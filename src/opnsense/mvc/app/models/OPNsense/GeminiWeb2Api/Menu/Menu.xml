@@ -1,0 +1,5 @@
+<menu>
+    <Services>
+        <GeminiWeb2Api VisibleName="Gemini Web2API" cssClass="fa fa-plug fa-fw" url="/ui/geminiweb2api/general/index" Order="95"/>
+    </Services>
+</menu>

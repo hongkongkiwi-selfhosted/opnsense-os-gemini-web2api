@@ -1,0 +1,9 @@
+<acl>
+    <page-services-geminiweb2api>
+        <name>Services: Gemini Web2API</name>
+        <patterns>
+            <pattern>ui/geminiweb2api/*</pattern>
+            <pattern>api/geminiweb2api/*</pattern>
+        </patterns>
+    </page-services-geminiweb2api>
+</acl>

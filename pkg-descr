@@ -1,0 +1,3 @@
+OPNsense plugin for running gemini-web2api-go on the firewall: self-hosted proxy turning the Gemini web app into OpenAI-compatible, native Gemini and MCP endpoints, with configd service control, config.xml settings, syslog and a bundled FreeBSD binary.
+
+WWW: https://github.com/hongkongkiwi-selfhosted/opnsense-os-gemini-web2api

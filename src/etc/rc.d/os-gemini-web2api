@@ -1,0 +1,29 @@
+#!/bin/sh
+# PROVIDE: geminiweb2api
+# REQUIRE: LOGIN NETWORKING
+# KEYWORD: shutdown
+
+. /etc/rc.subr
+
+name="geminiweb2api"
+rcvar="geminiweb2api_enable"
+command="/usr/sbin/daemon"
+procname="/usr/local/bin/gemini-web2api"
+pidfile="/var/run/gemini-web2api.pid"
+start_precmd="geminiweb2api_prestart"
+
+load_rc_config $name
+
+: ${geminiweb2api_enable:="NO"}
+: ${geminiweb2api_logfile:="/var/log/gemini-web2api.log"}
+: ${geminiweb2api_user:="_gemini"}
+
+geminiweb2api_prestart()
+{
+    /usr/local/opnsense/scripts/OPNsense/GeminiWeb2Api/prepare.sh || return 1
+    return 0
+}
+
+command_args="-H -p ${pidfile} -u ${geminiweb2api_user} -o ${geminiweb2api_logfile} /usr/local/opnsense/scripts/OPNsense/GeminiWeb2Api/run.sh"
+
+run_rc_command "$1"

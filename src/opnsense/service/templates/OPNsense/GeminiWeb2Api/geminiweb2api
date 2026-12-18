@@ -1,0 +1,7 @@
+{% if helpers.exists('OPNsense.GeminiWeb2Api.enabled') and OPNsense.GeminiWeb2Api.enabled == '1' %}
+geminiweb2api_enable="YES"
+{% else %}
+geminiweb2api_enable="NO"
+{% endif %}
+geminiweb2api_port="{{ OPNsense.GeminiWeb2Api.port|default('8083') }}"
+geminiweb2api_db="{{ OPNsense.GeminiWeb2Api.dbpath|default('/var/db/gemini-web2api/gemini.db') }}"

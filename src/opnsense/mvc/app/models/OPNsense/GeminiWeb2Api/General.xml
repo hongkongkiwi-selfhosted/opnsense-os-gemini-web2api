@@ -1,0 +1,32 @@
+<model>
+    <mount>//OPNsense/GeminiWeb2Api</mount>
+    <description>Gemini Web2API settings</description>
+    <version>1.0.0</version>
+    <items>
+        <enabled type="BooleanField">
+            <Default>0</Default>
+            <Required>Y</Required>
+        </enabled>
+        <port type="PortField">
+            <Default>8083</Default>
+            <Required>Y</Required>
+            <ValidationMessage>Please provide a valid port number between 1 and 65535.</ValidationMessage>
+        </port>
+        <admintoken type="TextField">
+            <Required>N</Required>
+            <Mask>/^[A-Za-z0-9._~+\/=-]*$/</Mask>
+            <ValidationMessage>Use letters, digits and . _ ~ + / = - only.</ValidationMessage>
+        </admintoken>
+        <apikey type="TextField">
+            <Required>N</Required>
+            <Mask>/^[A-Za-z0-9._~+\/=-]*$/</Mask>
+            <ValidationMessage>Use letters, digits and . _ ~ + / = - only.</ValidationMessage>
+        </apikey>
+        <dbpath type="TextField">
+            <Default>/var/db/gemini-web2api/gemini.db</Default>
+            <Required>Y</Required>
+            <Mask>/^\/[a-zA-Z0-9._\/-]+$/</Mask>
+            <ValidationMessage>Database path must be an absolute path.</ValidationMessage>
+        </dbpath>
+    </items>
+</model>

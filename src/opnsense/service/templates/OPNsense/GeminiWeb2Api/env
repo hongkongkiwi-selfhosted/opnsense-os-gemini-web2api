@@ -1,0 +1,6 @@
+{% set token = OPNsense.GeminiWeb2Api.admintoken|default('')|trim %}
+{% set key = OPNsense.GeminiWeb2Api.apikey|default('')|trim %}
+export ADMIN_TOKEN={{ token|tojson }}
+{% if key != '' %}
+export API_KEY={{ key|tojson }}
+{% endif %}

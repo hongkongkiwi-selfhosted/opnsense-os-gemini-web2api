@@ -1,0 +1,32 @@
+<form>
+    <field>
+        <id>general.enabled</id>
+        <label>Enabled</label>
+        <type>checkbox</type>
+        <help>Enable the Gemini web2api server.</help>
+    </field>
+    <field>
+        <id>general.port</id>
+        <label>Port</label>
+        <type>text</type>
+        <help>TCP port for the API and admin panel. Default is 8083.</help>
+    </field>
+    <field>
+        <id>general.admintoken</id>
+        <label>Admin Token</label>
+        <type>text</type>
+        <help>Admin panel login token. Strongly recommended when the server is reachable from the LAN.</help>
+    </field>
+    <field>
+        <id>general.apikey</id>
+        <label>API Key</label>
+        <type>text</type>
+        <help>Optional locked API key for /v1/* requests (overrides the key managed in the admin panel).</help>
+    </field>
+    <field>
+        <id>general.dbpath</id>
+        <label>Database Path</label>
+        <type>text</type>
+        <help>SQLite database path for cookies, proxies, stats and settings.</help>
+    </field>
+</form>
